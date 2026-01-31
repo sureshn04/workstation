@@ -17,7 +17,7 @@ From your `Brewfile`:
 - **Shell**: Oh My Zsh with Powerlevel10k theme
 - **Plugins**: zsh-syntax-highlighting, zsh-autosuggestions
 - **Tools**: colorls, git, nvm
-- **Apps**: iTerm2, Windsurf
+- **Apps**: Ghostty (terminal), Zed, Visual Studio Code
 - **Languages/CLI**: NVM for Node.js management, Amp CLI
 
 ## Customization
@@ -30,6 +30,6 @@ From your `Brewfile`:
 ## After Setup
 
 1. Run `p10k configure` to customize Powerlevel10k prompt
-2. Update iTerm2 profile if using Apple Silicon: `arch -arm64 /bin/zsh`
-3. Generate SSH key: `ssh-keygen -t ed25519 -C "your_email@example.com"`
-4. Add key to GitHub: `pbcopy < ~/.ssh/id_ed25519.pub`
+2. Generate SSH key: `ssh-keygen -t ed25519 -C "your_email@example.com"`
+3. Add key to GitHub: `pbcopy < ~/.ssh/id_ed25519.pub`
+4. Open Ghostty and set it as default terminal (if preferred)
