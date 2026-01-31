@@ -18,5 +18,8 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 echo "🎨 Setting up Oh My Zsh..."
 RUNZSH=no sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended || true
 
+git config --global user.name "Suresh"
+git config --global user.email "suresh.04n@gmail.com"
+
 echo "✅ Bootstrap complete!"
 echo "📝 Run: ./install.sh to continue setup"
