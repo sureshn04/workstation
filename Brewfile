@@ -12,5 +12,6 @@ brew "nvm"
 brew "colorls"
 
 # Cask apps
-cask "iterm2"
-cask "windsurf"
+cask "ghostty"
+cask "zed"
+cask "visual-studio-code"
